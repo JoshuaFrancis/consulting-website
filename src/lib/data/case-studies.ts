@@ -21,10 +21,13 @@ export type ApproachBlock =
   | { kind: "text"; text: string }
   | { kind: "list"; ordered?: boolean; label?: string; items: string[] }
   | { kind: "image"; src?: string; caption?: string; wide?: boolean; contain?: boolean; gradient?: boolean }
-  | { kind: "beforeAfter"; title?: string; before?: string; after?: string };
+  | { kind: "beforeAfter"; title?: string; before?: string; after?: string }
+  | { kind: "video"; src: string; poster?: string; caption?: string };
 
 export interface CaseStudy {
   slug: string;
+  /** Not ready to show: left out of the listing, next-project links and sitemap, and 404s in production. */
+  draft?: boolean;
   title: string;
   /** Shorter title for the collage/grid card, where a long title clips. Falls back to `title`. */
   cardTitle?: string;
@@ -39,6 +42,8 @@ export interface CaseStudy {
   challengeBlocks?: ApproachBlock[];
   approach: string | string[];
   results: { metric: string; description: string }[];
+  /** Show `results` only in the hero strip, not again as cards further down. */
+  resultsStripOnly?: boolean;
   /** Terse, dot-separated results shown as chips under the headline. */
   resultsLine?: string;
   /** "The result" narrative: summary lead + skimmable breakdown lists. */
@@ -62,6 +67,9 @@ export interface CaseStudy {
   challengeSummary?: string;
   /** One-line fix summary for the hero meta band. Falls back to `summary`. */
   solution?: string;
+  /** Full-bleed film hero in place of the framed screenshot. Paths have no extension.
+   *  `title` and `subtitle` are the short words over the film (the page title and summary stay for SEO). */
+  fullHero?: { video: string; poster: string; posterMobile: string; title?: string; subtitle?: string };
   /** The client contact I worked with, shown as a credibility byline in the hero. */
   contact?: { name: string; role: string; image?: string };
 }
@@ -628,4 +636,167 @@ export const caseStudies: CaseStudy[] = [
     },
     results: [],
   },
+  {
+    slug: "northern-touch-vintage",
+    draft: true,
+    title:
+      "Building a Photoreal 3D Storefront for a Toronto Vintage Shop That Changes With the Weather",
+    cardTitle: "A Photoreal 3D Storefront for a Toronto Vintage Shop",
+    image: "/case-ntv-hero.jpg",
+    cover: "/case-ntv-cover.jpg",
+    fullHero: {
+      video: "/case-ntv-hero",
+      poster: "/case-ntv-hero-poster",
+      posterMobile: "/case-ntv-hero-mobile-poster",
+      title: "Northern Touch Vintage",
+      subtitle: "A photoreal 3D storefront that changes with Toronto's weather.",
+    },
+    url: "https://northern-touch-vintage.vercel.app",
+    summary:
+      "A vintage streetwear shop on Richmond Street West, rebuilt in 3D down to the brickwork. The street outside follows Toronto's season, time of day and weather, and every piece on the rails comes live from the shop's Shopify.",
+    categories: ["Website Design", "3D", "E-commerce"],
+    client: "Northern Touch Vintage",
+    timeline: "2026",
+    relatedOffer: { slug: "website-design", label: "Website Design" },
+    clientBlurb:
+      "A one-of-one vintage streetwear shop at 594 Richmond St W, Toronto, run by its owner and curator, Aly Jamal.",
+    challengeSummary:
+      "The shop is the selling point. A standard store template turns a room full of character into a grid of product tiles, and every piece is gone once it sells.",
+    solution:
+      "A photoreal model of the real shop, inside and out, that keeps Toronto's clock and weather, with live Shopify stock hung on its rails.",
+    contact: {
+      name: "Aly Jamal",
+      role: "Owner & Curator, Northern Touch Vintage",
+      image: "/case-ntv-aly.jpg",
+    },
+    results: [
+      { metric: "37", description: "Photoreal storefront scenes" },
+      { metric: "95 min", description: "To render one desktop still" },
+      { metric: "4", description: "Holidays the street dresses up for" },
+      { metric: "1", description: "Source for every product: Shopify" },
+    ],
+    resultsStripOnly: true,
+    challenge:
+      "People don't come to Northern Touch for a T-shirt. They come for the room: the mural, the rails, the lounge in the back.",
+    challengeBlocks: [
+      {
+        kind: "text",
+        text: "People don't come to Northern Touch for a T-shirt. They come for the room: the mural, the rails, the lounge in the back.",
+      },
+      {
+        kind: "text",
+        text: "Vintage is one of a kind. Each piece exists once, sells once, and is gone. A store built like a catalogue makes every shop look the same, and leaves nothing behind when the rails empty out.",
+      },
+      { kind: "heading", label: "What The Site Needed To Do" },
+      {
+        kind: "list",
+        ordered: true,
+        items: [
+          "Feel like standing on Richmond Street, outside the actual door.",
+          "Show only what is really for sale, straight from Shopify, with nothing to maintain twice.",
+          "Let people book time in the shop, not just buy online.",
+        ],
+      },
+    ],
+    pullQuote: "The shop is the selling point, so the shop became the website.",
+    approach:
+      "I rebuilt the shop and its street in Blender from photos, rendered every season, time of day and weather, and hung live Shopify stock on the rails.",
+    approachBlocks: [
+      { kind: "heading", label: "The Real Street, Rebuilt" },
+      {
+        kind: "text",
+        text: "I modelled the block in Blender from photos of the building: the brick bay and arched sash windows, the front door, the signage, and the neighbours either side. Surfaces come from Poly Haven scans, matched round by round against the real thing.",
+      },
+      {
+        kind: "image",
+        src: "/case-ntv-storefront-photo.jpg",
+        caption: "594 Richmond St W, the reference for every render.",
+      },
+      {
+        kind: "beforeAfter",
+        title: "The storefront, first build and now",
+        before: "/case-ntv-before.jpg",
+        after: "/case-ntv-after.jpg",
+      },
+      { kind: "heading", label: "Toronto's Clock, Toronto's Weather" },
+      {
+        kind: "text",
+        text: "The street follows the visitor's season and time of day: morning, day, evening and night. Live weather picks clear, cloudy, rain or snow. Snow, rain and fireworks are drawn over the scene in three depths, so the street is never a frozen photo.",
+      },
+      {
+        kind: "video",
+        src: "/case-ntv-timelapse.mp4",
+        poster: "/case-ntv-timelapse-poster.jpg",
+        caption: "Fall, winter and the holidays, scene by scene.",
+      },
+      { kind: "image", src: "/case-ntv-winter-snow.jpg", caption: "A snowy winter night.", wide: true },
+      { kind: "heading", label: "Dressed for the Day" },
+      {
+        kind: "text",
+        text: "Canada Day, Halloween, Christmas and New Year's Eve each get their own renders, from flags and bunting to pumpkins on the steps and fireworks over the roofline.",
+      },
+      { kind: "image", src: "/case-ntv-halloween.jpg", caption: "Halloween night.", wide: true },
+      { kind: "heading", label: "Step Inside" },
+      {
+        kind: "text",
+        text: "Through the door is the shop itself: the front room, the green wall, the back-room mural, the lounge. Garments hang where they hang in real life, and each rail opens straight onto what's for sale.",
+      },
+      { kind: "image", src: "/case-ntv-shop-photo.jpg", caption: "The shop, photographed.", wide: true },
+      { kind: "image", src: "/case-ntv-interior.jpg", caption: "The shop, rendered.", wide: true },
+      { kind: "heading", label: "Shopify as the Only Source" },
+      {
+        kind: "text",
+        text: "Every product, price, photo and stock level comes from the shop's Shopify, cached at the edge. Sold pieces move to an Archive, so the work stays visible as a lookbook. The bag checks every piece against its live listing on load, on open and before checkout, and stops if anything has changed.",
+      },
+      { kind: "image", src: "/case-ntv-archive.jpg", caption: "The Archive, open beside the room.", wide: true },
+      { kind: "image", src: "/case-ntv-product.jpg", caption: "A product page.", wide: true },
+      { kind: "heading", label: "Booking and Phones" },
+      {
+        kind: "text",
+        text: "Private shopping and personal styling are booked right in the panel. Phones get their own portrait render of every scene and one floating bar for Shop, Book, About and Contact.",
+      },
+      { kind: "image", src: "/case-ntv-phones.jpg", caption: "The storefront, the room and booking on a phone.", wide: true },
+      { kind: "heading", label: "Performance" },
+      {
+        kind: "text",
+        text: "Scenes ship as AVIF and WebP at the size each screen needs, from phones to 5K displays and 32:9 ultra-wides. The site runs on Astro and Vercel, with real, indexable pages behind every view.",
+      },
+    ],
+    resultBlocks: [
+      {
+        kind: "text",
+        text: "A storefront that looks like the street outside your window right now, and a shop you can walk into from anywhere.",
+      },
+      {
+        kind: "list",
+        items: [
+          "37 storefront scenes across four seasons, four times of day and four kinds of weather.",
+          "Holiday renders for Canada Day, Halloween, Christmas and New Year's Eve.",
+          "A photoreal interior with live stock on its rails.",
+          "Shopify checkout, with every piece checked against its live listing.",
+          "Booking for private shopping and personal styling.",
+        ],
+      },
+    ],
+  },
 ];
+
+/**
+ * Display order for /work and for each case study's "Next case study" link.
+ * RoomLab is intentionally left out of the listing.
+ */
+const listingOrder: string[] = [
+  "shiki-studios-acting-school",
+  "splash-inn-dive-resort",
+  "synthminds-brand-platform",
+  "ai-image-creation-course",
+  "northern-touch-vintage",
+];
+
+/** Case studies that are live on the site (drafts excluded). */
+export const publishedCaseStudies = caseStudies.filter((s) => !s.draft);
+
+/** Listing order, drafts excluded. */
+export const caseStudyOrder: string[] = listingOrder.filter((slug) =>
+  publishedCaseStudies.some((s) => s.slug === slug),
+);

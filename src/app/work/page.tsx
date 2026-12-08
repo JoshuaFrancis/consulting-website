@@ -1,36 +1,22 @@
 import type { Metadata } from "next";
-import { PageHeader } from "@/components/layout/page-header";
-import { Section } from "@/components/layout/section";
-import { AnimatedSection } from "@/components/shared/animated-section";
 import { JsonLd } from "@/components/shared/json-ld";
-import { CTABanner } from "@/components/shared/cta-banner";
-import { CaseStudyCollage, type CollageRow } from "@/components/work/case-collage";
-import { caseStudies } from "@/lib/data/case-studies";
+import { CaseIndex } from "@/components/work/case-index";
+import { WorkCta } from "@/components/work/work-cta";
+import { caseStudies, caseStudyOrder } from "@/lib/data/case-studies";
 
 export const metadata: Metadata = {
   title: "Case Studies",
   description:
     "Credibility-first websites and products, designed and built end-to-end for premium brands, with measurable outcomes.",
-  alternates: {
-    canonical: "https://joshuafrancis.ca/work",
-  },
+  alternates: { canonical: "https://joshuafrancis.ca/work" },
 };
-
-// Alternating rows: each study is its image beside its own text; sides flip
-// row to row. Balanced across 3 studies, every image paired with its own text.
-const ROWS: CollageRow[] = [
-  { slug: "shiki-studios-acting-school", fill: "navy", imageLeft: true },
-  { slug: "splash-inn-dive-resort", fill: "blue", imageLeft: false },
-  { slug: "synthminds-brand-platform", fill: "white", imageLeft: true },
-  { slug: "ai-image-creation-course", fill: "navy", imageLeft: false },
-];
 
 const caseStudyListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
   name: "Case Studies",
-  itemListElement: ROWS.map((r, index) => {
-    const study = caseStudies.find((s) => s.slug === r.slug);
+  itemListElement: caseStudyOrder.map((slug, index) => {
+    const study = caseStudies.find((s) => s.slug === slug);
     return {
       "@type": "ListItem",
       position: index + 1,
@@ -38,7 +24,7 @@ const caseStudyListSchema = {
         "@type": "Article",
         headline: study?.title,
         description: study?.summary,
-        url: `https://joshuafrancis.ca/work/${r.slug}`,
+        url: `https://joshuafrancis.ca/work/${slug}`,
         author: { "@type": "Person", name: "Joshua Francis" },
       },
     };
@@ -47,20 +33,26 @@ const caseStudyListSchema = {
 
 export default function WorkPage() {
   return (
-    <>
+    <div className="bg-white text-neutral-950">
       <JsonLd data={caseStudyListSchema} />
-      <PageHeader
-        title="Case Studies"
-        subtitle="Credibility-first websites and products, designed and built end-to-end. A look at what happened when premium brands and founders worked with me."
-      />
 
-      <Section className="pt-0">
-        <AnimatedSection>
-          <CaseStudyCollage rows={ROWS} className="ring-1 ring-border" />
-        </AnimatedSection>
-      </Section>
+      <header className="mx-auto w-full max-w-[90rem] px-6 pb-12 pt-32 md:px-12 md:pb-16 md:pt-40">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
+          <h1 className="font-sans text-[clamp(3.5rem,10vw,9rem)] font-bold leading-[0.84] tracking-[-0.06em] lg:col-span-8">
+            Selected work
+          </h1>
+          <div className="text-neutral-600 lg:col-span-4 lg:text-right">
+            <p className="leading-relaxed">
+              Websites and products I designed and built end-to-end, and what changed for the
+              business afterwards.
+            </p>
+          </div>
+        </div>
+      </header>
 
-      <CTABanner />
-    </>
+      <CaseIndex />
+
+      <WorkCta />
+    </div>
   );
 }

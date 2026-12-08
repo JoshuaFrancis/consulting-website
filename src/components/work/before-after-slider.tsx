@@ -31,9 +31,7 @@ function Panel({
       <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-dashed border-white/20">
         <ImageIcon className="h-5 w-5" />
       </div>
-      <span className="font-mono text-[11px] uppercase tracking-[0.18em]">
-        {kind} screenshot
-      </span>
+      <span className="text-sm capitalize">{kind} screenshot to come</span>
     </div>
   );
 }
@@ -59,15 +57,10 @@ export function BeforeAfterSlider({
   }, []);
 
   return (
-    <div>
-      {title && (
-        <div className="mb-4 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-          {title}
-        </div>
-      )}
+    <figure>
       <div
         ref={ref}
-        className="group relative aspect-[16/9] w-full cursor-ew-resize select-none overflow-hidden rounded-2xl border border-border shadow-xl"
+        className="group relative aspect-[16/9] w-full cursor-ew-resize select-none overflow-hidden bg-neutral-100"
         style={{ touchAction: "none" }}
         onDragStart={(e) => e.preventDefault()}
         onPointerDown={(e) => {
@@ -92,21 +85,21 @@ export function BeforeAfterSlider({
         </div>
 
         {/* labels */}
-        <span className="pointer-events-none absolute left-3 bottom-3 rounded-full bg-black/70 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-white/80 backdrop-blur">
+        <span className="pointer-events-none absolute left-3 bottom-3 rounded bg-black/65 px-2 py-0.5 text-xs font-medium text-white">
           Before
         </span>
-        <span className="pointer-events-none absolute right-3 bottom-3 rounded-full bg-accent px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-white">
+        <span className="pointer-events-none absolute right-3 bottom-3 rounded bg-black/65 px-2 py-0.5 text-xs font-medium text-white">
           After
         </span>
 
         {/* divider + handle */}
         <div
-          className="pointer-events-none absolute inset-y-0 z-10 w-0.5 bg-white/90 shadow-[0_0_12px_rgba(0,0,0,0.4)]"
+          className="pointer-events-none absolute inset-y-0 z-10 w-px bg-white"
           style={{ left: `${pos}%` }}
         >
           <div
             className={cn(
-              "absolute top-1/2 left-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-white text-foreground shadow-lg transition-transform",
+              "absolute top-1/2 left-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-foreground shadow-md transition-transform",
               "group-hover:scale-105"
             )}
           >
@@ -114,6 +107,11 @@ export function BeforeAfterSlider({
           </div>
         </div>
       </div>
-    </div>
+      {title && (
+        <figcaption className="mt-3 text-sm text-neutral-500">
+          {title}. Drag to compare.
+        </figcaption>
+      )}
+    </figure>
   );
 }

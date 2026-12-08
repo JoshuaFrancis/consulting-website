@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next";
-import { caseStudies } from "@/lib/data/case-studies";
+import { publishedCaseStudies } from "@/lib/data/case-studies";
 import { researchPosts } from "@/lib/data/research";
 import { BREAKDOWNS_ENABLED } from "@/lib/flags";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://joshuafrancis.ca";
 
-  const caseStudyUrls = caseStudies.map((study) => ({
+  const caseStudyUrls = publishedCaseStudies.map((study) => ({
     url: `${baseUrl}/work/${study.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,

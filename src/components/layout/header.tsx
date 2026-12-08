@@ -14,6 +14,7 @@ export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [darkHero, setDarkHero] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -22,9 +23,14 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Over the dark homepage hero the bar goes transparent with light text,
+  // Pages can open on a dark full-bleed hero (marked data-dark-hero).
+  useEffect(() => {
+    setDarkHero(!!document.querySelector("[data-dark-hero]"));
+  }, [pathname]);
+
+  // Over a dark hero the bar goes transparent with light text,
   // then regains the light glass treatment once the page scrolls.
-  const overHero = pathname === "/" && !scrolled;
+  const overHero = (pathname === "/" || darkHero) && !scrolled;
 
   const isActive = (href: string) =>
     pathname === href || pathname.startsWith(href + "/");

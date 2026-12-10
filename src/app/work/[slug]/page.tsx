@@ -188,7 +188,6 @@ export default async function CaseStudyPage({ params }: PageProps) {
 
   const credits: { label: string; value: React.ReactNode }[] = [
     { label: "Client", value: study.client },
-    ...(study.contact ? [{ label: "With", value: `${study.contact.name}, ${study.contact.role}` }] : []),
     { label: "Services", value: study.categories.join(", ") },
     { label: "Timeline", value: study.timeline },
     ...(study.url && host

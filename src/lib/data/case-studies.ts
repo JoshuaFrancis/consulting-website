@@ -552,6 +552,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "synthminds-brand-platform",
+    draft: true,
     title: "Synthminds: AI Consulting Brand & Web Platform",
     image: "/synthminds-site.png",
     cover: "/case-synthminds-cover.jpg",

@@ -9,8 +9,7 @@ import { CaseStudyCollage, type CollageRow } from "@/components/work/case-collag
 const ROWS: CollageRow[] = [
   { slug: "shiki-studios-acting-school", fill: "navy", imageLeft: true },
   { slug: "splash-inn-dive-resort", fill: "blue", imageLeft: false },
-  { slug: "synthminds-brand-platform", fill: "white", imageLeft: true },
-  { slug: "ai-image-creation-course", fill: "navy", imageLeft: false },
+  { slug: "ai-image-creation-course", fill: "white", imageLeft: true },
 ];
 
 export function FeaturedWork() {

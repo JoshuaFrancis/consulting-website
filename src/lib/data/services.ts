@@ -1090,7 +1090,7 @@ const serviceList: Service[] = [
       { metric: "6×", label: "Faster load time for Shiki Studios" },
       { metric: "+41%", label: "More actors enrolled after Shiki Studios' launch" },
     ],
-    caseStudySlugs: ["shiki-studios-acting-school", "synthminds-brand-platform"],
+    caseStudySlugs: ["shiki-studios-acting-school"],
     faqs: [
       {
         question: "How is this different from hiring an agency?",

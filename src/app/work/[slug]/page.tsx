@@ -11,12 +11,11 @@ import { BookButton } from "@/components/booking/book-button";
 import { WorkCta, INK_BUTTON } from "@/components/work/work-cta";
 import {
   caseStudies,
-  caseStudyOrder,
   publishedCaseStudies,
   type ApproachBlock,
   type CaseStudy,
 } from "@/lib/data/case-studies";
-import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -147,10 +146,6 @@ export default async function CaseStudyPage({ params }: PageProps) {
 
   const host = hostOf(study.url);
   const cover = study.cover ?? study.image;
-  const position = caseStudyOrder.indexOf(study.slug);
-  const nextSlug = caseStudyOrder[(position + 1) % caseStudyOrder.length];
-  const next = nextSlug !== study.slug ? caseStudies.find((s) => s.slug === nextSlug) : undefined;
-  const nextCover = next ? next.cover ?? next.image : undefined;
 
   const chapters = [
     { id: "starting-point", title: "The starting point", blocks: study.challengeBlocks ?? toBlocks(study.challenge) },
@@ -395,34 +390,6 @@ export default async function CaseStudyPage({ params }: PageProps) {
 
       <WorkCta />
 
-      {/* ─── Next project tile ─── */}
-      {next && (
-        <Link
-          href={`/work/${next.slug}`}
-          className="group grid grid-cols-1 bg-neutral-950 text-white lg:min-h-[70svh] lg:grid-cols-2"
-        >
-          <div className="flex flex-col justify-end px-6 py-12 md:px-12 lg:py-14">
-            <p className="max-w-2xl text-balance text-[clamp(2.25rem,4.4vw,4rem)] font-semibold leading-[0.98] tracking-[-0.04em]">
-              {next.cardTitle ?? next.title}
-            </p>
-            <span className="mt-10 inline-flex items-center gap-3 text-lg font-medium">
-              Next project
-              <ArrowRight className="h-6 w-6 transition-transform duration-300 group-hover:translate-x-2" />
-            </span>
-          </div>
-          <div className="relative min-h-[50svh] overflow-hidden bg-neutral-900 lg:min-h-0">
-            {nextCover && (
-              <Image
-                src={nextCover}
-                alt=""
-                fill
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.03]"
-              />
-            )}
-          </div>
-        </Link>
-      )}
     </div>
   );
 }

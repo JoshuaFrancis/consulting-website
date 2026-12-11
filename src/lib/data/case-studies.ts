@@ -28,6 +28,8 @@ export interface CaseStudy {
   slug: string;
   /** Not ready to show: left out of the listing, next-project links and sitemap, and 404s in production. */
   draft?: boolean;
+  /** Show the whole hero cover (letterboxed on black) instead of cropping it to fill the panel. For wide slides with text. */
+  coverContain?: boolean;
   title: string;
   /** Shorter title for the collage/grid card, where a long title clips. Falls back to `title`. */
   cardTitle?: string;
@@ -466,6 +468,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "ai-image-creation-course",
+    coverContain: true,
     title:
       "From Manual Grind to a Repeatable AI Visual Workflow, in Three Weeks",
     image: "/Ai-Image-Course.jpg",

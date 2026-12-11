@@ -213,7 +213,11 @@ export default async function CaseStudyPage({ params }: PageProps) {
       {/* ─── Split hero: the work left, the credits right ─── */}
       <section className="pt-16">
         <div className="grid grid-cols-1 lg:min-h-[calc(100svh-4rem)] lg:grid-cols-2">
-          <div className="relative min-h-[56svh] overflow-hidden bg-neutral-900 lg:min-h-0">
+          <div
+            className={`relative overflow-hidden lg:min-h-0 ${
+              study.coverContain ? "aspect-[1290/820] bg-black lg:aspect-auto" : "min-h-[56svh] bg-neutral-900"
+            }`}
+          >
             {study.fullHero ? (
               <CaseHeroVideo
                 base={study.fullHero.video}
@@ -222,7 +226,14 @@ export default async function CaseStudyPage({ params }: PageProps) {
               />
             ) : (
               cover && (
-                <Image src={cover} alt="" fill priority sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+                <Image
+                  src={cover}
+                  alt=""
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className={study.coverContain ? "object-contain" : "object-cover"}
+                />
               )
             )}
           </div>

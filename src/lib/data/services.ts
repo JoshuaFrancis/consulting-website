@@ -605,7 +605,7 @@ const serviceList: Service[] = [
       {
         question: "Do you handle design or do I need a designer?",
         answer:
-          "I do both. Design and engineering in one person means no handoff friction and faster iteration. If you have a designer you love, I can work with them too.",
+          "I do both. Having design and engineering in one person means faster iteration. If you have a designer you love, I can work with them too.",
       },
     ],
     whoItsFor:
@@ -951,9 +951,9 @@ const serviceList: Service[] = [
       "Design-led, custom-built websites for premium service brands, engineered to signal trust, justify your fees, and stop you discounting to win work you should have closed at full price.",
     heroHeadline: "Look as premium as you are, before the first call.",
     heroSubhead:
-      "Designed and built end-to-end by one person, so the premium positioning survives all the way from first concept to live site. No templates, no outsourced handoffs, no gap between what it looks like and what it earns.",
+      "Designed and built by one accountable owner, so the premium positioning survives all the way from first concept to live site. No templates, no gap between what it looks like and what it earns.",
     description:
-      "Trust is engineered, not decorated. I design and build the whole thing myself, so the premium positioning survives from first concept to live site.",
+      "Trust is engineered, not decorated. I design and build the site myself, so the premium positioning survives from first concept to live site.",
     forWho: "Premium service brands, studios, agencies & firms",
     trustSignal:
       "Designed & built Synthminds (clients incl. NVIDIA, PwC, Kraft Heinz) · Shiki Studios: 100/100 PageSpeed, 6× faster",
@@ -1023,7 +1023,7 @@ const serviceList: Service[] = [
       {
         title: "In-house design + engineering",
         description:
-          "I design it and build it. No designer-to-developer handoff where the vision gets lost, no finger-pointing when something breaks.",
+          "I design it and build it, so what you approve is what goes live, and there is no finger-pointing when something breaks.",
       },
       {
         title: "Performance & mobile build",
@@ -1055,7 +1055,7 @@ const serviceList: Service[] = [
     ],
     retainerIncludes: [
       "Senior, custom design, no templates",
-      "Design and engineering by one person, no handoff",
+      "One accountable owner for design and engineering",
       "Trust and credibility layer placed to convert",
       "Fee-justifying messaging and positioning",
       "Fast, secure, mobile-first build",
@@ -1069,9 +1069,9 @@ const serviceList: Service[] = [
           "I learn your firm, your premium buyer, and exactly where the current site is costing you credibility. We decide what has to be true in the first five seconds.",
       },
       {
-        title: "Design & build, no handoff",
+        title: "Design & build",
         description:
-          "I design and engineer it, senior, custom, fast, mobile-first, with your proof and positioning placed where they convert. One person owns the whole thing.",
+          "I design and engineer it, senior, custom, fast, mobile-first, with your proof and positioning placed where they convert. One person is accountable for the result.",
       },
       {
         title: "Launch & own, it stays sharp",
@@ -1084,7 +1084,7 @@ const serviceList: Service[] = [
       "Premium, custom rebuilds are typically a five-figure investment, scoped to the firm on a call.",
     proofHeadline: "Sites that move the business, not just the brand",
     proofIntro:
-      "I design and build it myself, no template that looks like everyone else's, no designer-to-developer handoff where the vision gets lost. One person owning the whole thing is how a site carries premium positioning all the way to launch.",
+      "I design and build it myself, no template that looks like everyone else's. One person accountable for the result is how a site carries premium positioning all the way to launch.",
     proofPoints: [
       { metric: "100/100", label: "Desktop PageSpeed for Shiki Studios, up from 44" },
       { metric: "6×", label: "Faster load time for Shiki Studios" },
@@ -1280,7 +1280,7 @@ const serviceList: Service[] = [
     proofPoints: [
       { metric: "End-to-end", label: "AI, app, payments & marketing shipped solo (RoomLab)" },
       { metric: "Live", label: "Rescued a buggy, never-launched outsourced app (CueActor)" },
-      { metric: "1 owner", label: "Audit → finish → launch → stay, no handoffs" },
+      { metric: "1 owner", label: "Audit → finish → launch → stay" },
     ],
     caseStudySlugs: ["roomlab-ai-interior-design"],
     faqs: [

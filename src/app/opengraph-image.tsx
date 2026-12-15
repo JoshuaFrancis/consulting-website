@@ -63,8 +63,8 @@ export default function OpengraphImage() {
               color: "rgba(255,255,255,0.62)",
             }}
           >
-            Look as established as you already are. One owner who designs and
-            builds, no handoff.
+            Look as established as you already are. One accountable owner
+            for design and build.
           </div>
         </div>
       </div>

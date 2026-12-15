@@ -8,7 +8,7 @@ import { CalEmbed } from "@/components/booking/cal-embed";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Book a free consultation with Joshua Francis, Toronto-based designer & developer. Credibility-first websites for premium service brands, designed and built end-to-end by one owner.",
+    "Book a free consultation with Joshua Francis, Toronto-based designer & developer. Credibility-first websites for premium service brands, with one accountable owner for design and build.",
   alternates: {
     canonical: "https://joshuafrancis.ca/contact",
   },
@@ -19,7 +19,7 @@ const contactPageSchema = {
   "@type": "ContactPage",
   name: "Contact Joshua Francis",
   description:
-    "Get in touch with Joshua Francis about a credibility-first website for your premium service brand, designed and built end-to-end by one accountable owner.",
+    "Get in touch with Joshua Francis about a credibility-first website for your premium service brand, with one accountable owner for design and build.",
   url: "https://joshuafrancis.ca/contact",
   mainEntity: {
     "@type": "Person",

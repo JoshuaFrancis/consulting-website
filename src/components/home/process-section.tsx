@@ -12,7 +12,7 @@ const STEPS = [
   {
     num: "02",
     title: "I design and build it",
-    body: "One owner, start to finish. You see the direction early, give feedback as it takes shape, and never manage a designer-to-developer handoff.",
+    body: "One point of contact, start to finish. You see the direction early, give feedback as it takes shape, and always know who is responsible.",
   },
   {
     num: "03",

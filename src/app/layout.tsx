@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | Joshua Francis",
   },
   description:
-    "I design and build credibility-first websites for premium service brands, engineered to make you look as established as you actually are, so the right clients take you seriously and you can hold your prices. One accountable owner, design and build, no handoff.",
+    "I design and build credibility-first websites for premium service brands, engineered to make you look as established as you actually are, so the right clients take you seriously and you can hold your prices. One accountable owner for design and build.",
   openGraph: {
     title: "Joshua Francis | Credibility-First Websites for Premium Brands",
     description:

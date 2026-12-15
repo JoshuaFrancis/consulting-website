@@ -13,8 +13,8 @@ export function Footer() {
               <Logo plain />
             </Link>
             <p className="mt-3 text-sm text-muted-foreground leading-relaxed max-w-xs">
-              Credibility-first websites for premium service brands. Designed
-              and built end-to-end by one owner.
+              Credibility-first websites for premium service brands. One
+              accountable owner for design and build.
             </p>
           </div>
 

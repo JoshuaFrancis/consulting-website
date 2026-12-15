@@ -27,9 +27,9 @@ const COMPONENTS = [
     body: "Messaging and structure that hold your price. No more discounting to close work you should win at full rate.",
   },
   {
-    tag: "Handoff mess",
+    tag: "Nobody owns the result",
     title: "One owner: design + build",
-    body: "I design it and I build it. No handoff, no finger-pointing. One person accountable for the whole thing.",
+    body: "I design it and I build it. One person accountable for the result, so there is no finger-pointing.",
   },
   {
     tag: "Stale after launch",

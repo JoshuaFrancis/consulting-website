@@ -14,7 +14,7 @@ const websiteSchema = {
   name: "Joshua Francis | Credibility-First Websites for Premium Brands",
   url: "https://joshuafrancis.ca",
   description:
-    "Joshua Francis designs and builds credibility-first websites for premium service brands, engineered to make you look as established as you actually are, so the right clients take you seriously and you can hold your prices. One accountable owner, design and build, no handoff.",
+    "Joshua Francis designs and builds credibility-first websites for premium service brands, engineered to make you look as established as you actually are, so the right clients take you seriously and you can hold your prices. One accountable owner for design and build.",
   publisher: {
     "@type": "Person",
     name: "Joshua Francis",

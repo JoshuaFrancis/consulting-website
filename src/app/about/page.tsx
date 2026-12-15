@@ -79,7 +79,7 @@ const aboutFaqs = [
   {
     question: "What makes Joshua Francis different from other web designers?",
     answer:
-      "Most website projects pass through a chain of people, an agency designs it, a developer builds it, and no one owns the result. Joshua designs and builds the whole thing himself, so the premium positioning survives from first concept to live site. His unusual range, finance, enterprise AI, and product design, means he engineers credibility into the site rather than just decorating it.",
+      "Most website projects pass through a chain of people, an agency designs it, a developer builds it, and no one owns the result. Joshua designs and builds the site himself, so the premium positioning survives from first concept to live site. His unusual range, finance, enterprise AI, and product design, means he engineers credibility into the site rather than just decorating it.",
   },
   {
     question: "What work has Joshua Francis done?",
@@ -104,9 +104,9 @@ const aboutFaqSchema = {
 const values = [
   {
     icon: Target,
-    title: "One owner, end to end",
+    title: "One accountable owner",
     description:
-      "I design it and I build it. No handoff between a designer and a developer, no finger-pointing. One person accountable for how the site looks and how it works.",
+      "I design it and I build it. One person is accountable for how the site looks and how it works, so there is no finger-pointing.",
   },
   {
     icon: Users,
@@ -216,8 +216,8 @@ export default function AboutPage() {
               <p>
                 When you work with me, you get one person who understands the
                 business case, designs the experience, and builds and ships the
-                site. No handoff, no committee. That&apos;s not typical, and
-                it&apos;s why the sites I build actually move the business.
+                site. That&apos;s not typical, and it&apos;s why the sites I build
+                actually move the business.
               </p>
             </div>
           </AnimatedSection>

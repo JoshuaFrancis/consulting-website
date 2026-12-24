@@ -6,9 +6,9 @@ import { ShaderBackground } from "@/components/ui/hero-shader";
 type Brand = { name: string; logo?: string; logoClass?: string };
 
 const brands: Brand[] = [
-  { name: "NVIDIA", logo: "/logos/nvidia.png", logoClass: "h-4 md:h-5" },
+  { name: "HubSpot", logo: "/logos/hubspot.svg", logoClass: "h-6 md:h-7" },
   { name: "Kraft Heinz", logo: "/logos/kraft-heinz.png", logoClass: "h-5 md:h-6" },
-  { name: "Goodyear", logo: "/logos/goodyear.png", logoClass: "h-6 md:h-7" },
+  { name: "GE HealthCare", logo: "/logos/ge-healthcare.png", logoClass: "h-6 md:h-7" },
   { name: "Uplimit", logo: "/logos/uplimit.png", logoClass: "h-6 md:h-7" },
 ];
 

@@ -181,7 +181,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
   const chapters = [
     { id: "starting-point", title: "The starting point", blocks: study.challengeBlocks ?? toBlocks(study.challenge) },
     { id: "solution", title: "The solution", blocks: study.approachBlocks ?? toBlocks(study.approach) },
-    ...(study.resultBlocks ? [{ id: "result", title: "The result", blocks: study.resultBlocks }] : []),
+    ...(study.resultBlocks ? [{ id: "result", title: study.resultTitle ?? "The result", blocks: study.resultBlocks }] : []),
   ];
   const contents = [
     ...chapters.map(({ id, title }) => ({ id, title })),

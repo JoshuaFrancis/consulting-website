@@ -49,6 +49,8 @@ export interface CaseStudy {
   resultsStripOnly?: boolean;
   /** Terse, dot-separated results shown as chips under the headline. */
   resultsLine?: string;
+  /** Chapter title for `resultBlocks`. Defaults to "The result". */
+  resultTitle?: string;
   /** "The result" narrative: summary lead + skimmable breakdown lists. */
   resultBlocks?: ApproachBlock[];
   /** A pull-quote lifted from the narrative, shown as an editorial breaker. */
@@ -594,7 +596,7 @@ export const caseStudies: CaseStudy[] = [
     },
     url: "https://northern-touch-vintage.vercel.app",
     summary:
-      "A vintage streetwear shop on Richmond Street West, rebuilt in 3D down to the brickwork. The street outside follows Toronto's season, time of day and weather, and every piece on the rails comes live from the shop's Shopify.",
+      "People come to Northern Touch for the room as much as the clothes. So I rebuilt the shop in 3D, from the brickwork to the back-room mural. The street outside follows Toronto's season, time of day and weather, and you can walk in, browse the rails and book time with Aly.",
     categories: ["Website Design", "3D", "E-commerce"],
     client: "Northern Touch Vintage",
     timeline: "2026",
@@ -610,19 +612,13 @@ export const caseStudies: CaseStudy[] = [
       role: "Owner & Curator, Northern Touch Vintage",
       image: "/case-ntv-aly.jpg",
     },
-    results: [
-      { metric: "37", description: "Photoreal storefront scenes" },
-      { metric: "95 min", description: "To render one desktop still" },
-      { metric: "4", description: "Holidays the street dresses up for" },
-      { metric: "1", description: "Source for every product: Shopify" },
-    ],
-    resultsStripOnly: true,
+    results: [],
     challenge:
-      "People don't come to Northern Touch for a T-shirt. They come for the room: the mural, the rails, the lounge in the back.",
+      "The room is the draw: the mural, the rails, the lounge in the back.",
     challengeBlocks: [
       {
         kind: "text",
-        text: "People don't come to Northern Touch for a T-shirt. They come for the room: the mural, the rails, the lounge in the back.",
+        text: "The room is the draw: the mural, the rails, the lounge in the back.",
       },
       {
         kind: "text",
@@ -684,10 +680,10 @@ export const caseStudies: CaseStudy[] = [
       },
       { kind: "image", src: "/case-ntv-shop-photo.jpg", caption: "The shop, photographed.", wide: true },
       { kind: "image", src: "/case-ntv-interior.jpg", caption: "The shop, rendered.", wide: true },
-      { kind: "heading", label: "Shopify as the Only Source" },
+      { kind: "heading", label: "Easy to Run" },
       {
         kind: "text",
-        text: "Every product, price, photo and stock level comes from the shop's Shopify, cached at the edge. Sold pieces move to an Archive, so the work stays visible as a lookbook. The bag checks every piece against its live listing on load, on open and before checkout, and stops if anything has changed.",
+        text: "Aly adds a piece in Shopify and it shows up in the shop, with nothing to update twice. Sold pieces move to an Archive, so past finds stay on show as a lookbook.",
       },
       { kind: "image", src: "/case-ntv-archive.jpg", caption: "The Archive, open beside the room.", wide: true },
       { kind: "image", src: "/case-ntv-product.jpg", caption: "A product page.", wide: true },
@@ -703,19 +699,20 @@ export const caseStudies: CaseStudy[] = [
         text: "Scenes ship as AVIF and WebP at the size each screen needs, from phones to 5K displays and 32:9 ultra-wides. The site runs on Astro and Vercel, with real, indexable pages behind every view.",
       },
     ],
+    resultTitle: "What's there now",
     resultBlocks: [
       {
         kind: "text",
-        text: "A storefront that looks like the street outside your window right now, and a shop you can walk into from anywhere.",
+        text: "A storefront that looks like the street outside right now, and a shop you can walk into from anywhere.",
       },
       {
         kind: "list",
+        label: "What a visitor can do",
         items: [
-          "37 storefront scenes across four seasons, four times of day and four kinds of weather.",
-          "Holiday renders for Canada Day, Halloween, Christmas and New Year's Eve.",
-          "A photoreal interior with live stock on its rails.",
-          "Shopify checkout, with every piece checked against its live listing.",
-          "Booking for private shopping and personal styling.",
+          "See the shop on Richmond Street in today's season, light and weather.",
+          "Step inside and look around the front room, the green wall, the back-room mural and the lounge.",
+          "Browse the rails, open a piece and buy it online.",
+          "Book private shopping or personal styling.",
         ],
       },
     ],

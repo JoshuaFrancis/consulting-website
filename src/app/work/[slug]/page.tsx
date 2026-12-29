@@ -91,6 +91,37 @@ function Blocks({ blocks, alt }: { blocks: ApproachBlock[]; alt: string }) {
                 </ol>
               </div>
             );
+          case "table":
+            return (
+              <table key={i} className="w-full max-w-[40rem] text-[0.9375rem]">
+                <thead>
+                  <tr className="border-b border-neutral-950 text-sm text-neutral-500">
+                    {block.columns.map((col, j) => (
+                      <th key={col} scope="col" className={`py-3 font-normal ${j ? "pl-4 text-right" : "text-left"}`}>
+                        {col}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map(([label, ...cells]) => (
+                    <tr key={label} className="border-b border-neutral-200">
+                      <th scope="row" className="py-4 text-left font-normal text-neutral-950">{label}</th>
+                      {cells.map((cell, j) => (
+                        <td
+                          key={j}
+                          className={`py-4 pl-4 text-right tabular-nums ${
+                            j === cells.length - 1 ? "font-semibold text-neutral-950" : "text-neutral-500"
+                          }`}
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            );
           case "beforeAfter":
             return (
               <div key={i} className="py-6">

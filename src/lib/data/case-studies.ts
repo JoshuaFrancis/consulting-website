@@ -675,13 +675,6 @@ export const caseStudies: CaseStudy[] = [
       },
       { kind: "image", src: "/case-ntv-shop-photo.jpg", caption: "The real shop.", wide: true },
       { kind: "image", src: "/case-ntv-room.jpg", caption: "The shop on the website.", wide: true },
-      { kind: "heading", label: "Easy to Run" },
-      {
-        kind: "text",
-        text: "Aly adds a piece in Shopify and it shows up in the shop, with nothing to update twice. Sold pieces move to an Archive, so past finds stay on show as a lookbook.",
-      },
-      { kind: "image", src: "/case-ntv-archive-panel.jpg", caption: "The Archive.", wide: true },
-      { kind: "image", src: "/case-ntv-product-page.jpg", caption: "A product page.", wide: true },
       { kind: "heading", label: "Booking and Phones" },
       {
         kind: "text",

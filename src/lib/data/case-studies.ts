@@ -637,28 +637,23 @@ export const caseStudies: CaseStudy[] = [
     ],
     pullQuote: "The shop is the selling point, so the shop became the website.",
     approach:
-      "I rebuilt the shop and its street in Blender from photos, rendered every season, time of day and weather, and hung live Shopify stock on the rails.",
+      "I rebuilt the shop and its street in 3D, matched to Toronto's season, time of day and weather, with real pieces on the rails.",
     approachBlocks: [
       { kind: "heading", label: "The Real Street, Rebuilt" },
       {
         kind: "text",
-        text: "I modelled the block in Blender from photos of the building: the brick bay and arched sash windows, the front door, the signage, and the neighbours either side. Surfaces come from Poly Haven scans, matched round by round against the real thing.",
+        text: "Anyone who has walked past will recognise it: the brick bay and arched windows, the front door, the signage, and the neighbours either side. Before you've seen a single piece, you know where you are.",
       },
       {
         kind: "image",
         src: "/case-ntv-storefront-photo.jpg",
-        caption: "594 Richmond St W, the reference for every render.",
+        caption: "The real shop, at 594 Richmond St W.",
       },
-      {
-        kind: "beforeAfter",
-        title: "The storefront, first build and now",
-        before: "/case-ntv-before.jpg",
-        after: "/case-ntv-after.jpg",
-      },
+      { kind: "image", src: "/case-ntv-after.jpg", caption: "The storefront on the website.", wide: true },
       { kind: "heading", label: "Toronto's Clock, Toronto's Weather" },
       {
         kind: "text",
-        text: "The street follows the visitor's season and time of day: morning, day, evening and night. Live weather picks clear, cloudy, rain or snow. Snow, rain and fireworks are drawn over the scene in three depths, so the street is never a frozen photo.",
+        text: "The street follows the season and the time of day, from morning through to night. When it's snowing in Toronto, it's snowing outside the shop. There's a reason to come back, because it rarely looks the same twice.",
       },
       {
         kind: "video",
@@ -670,7 +665,7 @@ export const caseStudies: CaseStudy[] = [
       { kind: "heading", label: "Dressed for the Day" },
       {
         kind: "text",
-        text: "Canada Day, Halloween, Christmas and New Year's Eve each get their own renders, from flags and bunting to pumpkins on the steps and fireworks over the roofline.",
+        text: "Canada Day, Halloween, Christmas and New Year's Eve each get their own look, from flags and bunting to pumpkins on the steps and fireworks over the roofline.",
       },
       { kind: "image", src: "/case-ntv-halloween.jpg", caption: "Halloween night.", wide: true },
       { kind: "heading", label: "Step Inside" },
@@ -678,8 +673,8 @@ export const caseStudies: CaseStudy[] = [
         kind: "text",
         text: "Through the door is the shop itself: the front room, the green wall, the back-room mural, the lounge. Garments hang where they hang in real life, and each rail opens straight onto what's for sale.",
       },
-      { kind: "image", src: "/case-ntv-shop-photo.jpg", caption: "The shop, photographed.", wide: true },
-      { kind: "image", src: "/case-ntv-interior.jpg", caption: "The shop, rendered.", wide: true },
+      { kind: "image", src: "/case-ntv-shop-photo.jpg", caption: "The real shop.", wide: true },
+      { kind: "image", src: "/case-ntv-interior.jpg", caption: "The shop on the website.", wide: true },
       { kind: "heading", label: "Easy to Run" },
       {
         kind: "text",
@@ -690,14 +685,9 @@ export const caseStudies: CaseStudy[] = [
       { kind: "heading", label: "Booking and Phones" },
       {
         kind: "text",
-        text: "Private shopping and personal styling are booked right in the panel. Phones get their own portrait render of every scene and one floating bar for Shop, Book, About and Contact.",
+        text: "Visitors can book private shopping or personal styling without leaving the shop. On a phone, the street and the room fill the screen, with Shop, Book, About and Contact always within reach.",
       },
       { kind: "image", src: "/case-ntv-phones.jpg", caption: "The storefront, the room and booking on a phone.", wide: true },
-      { kind: "heading", label: "Performance" },
-      {
-        kind: "text",
-        text: "Scenes ship as AVIF and WebP at the size each screen needs, from phones to 5K displays and 32:9 ultra-wides. The site runs on Astro and Vercel, with real, indexable pages behind every view.",
-      },
     ],
     resultTitle: "What's there now",
     resultBlocks: [

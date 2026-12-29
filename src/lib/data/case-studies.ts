@@ -81,13 +81,13 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "shiki-studios-acting-school",
     title:
-      "How I Rebuilt the Website for a Toronto Acting School Whose Alumni Appear on Netflix, Prime Video, and Paramount+",
-    cardTitle: "How I Rebuilt the Website for a Toronto Acting School",
+      "Sign-Ups Up 41%: Rebuilding the Website for a Toronto Acting School with Alumni on Netflix",
+    cardTitle: "Sign-Ups Up 41% for a Toronto Acting School with Alumni on Netflix",
     image: "/shiki-studios.jpg",
     cover: "/case-shiki-stage.png",
     url: "https://shikistudios.com",
     summary:
-      "A premium rebuild for a Toronto on-camera acting school whose alumni appear on Netflix, Prime Video, and Paramount+. A demo-reel-led hero, instant Cal.com and Stripe booking on every service, and a build that scored a perfect 100 on desktop PageSpeed, up from 44.",
+      "A premium rebuild for a Toronto on-camera acting school whose alumni appear on Netflix, Prime Video, and Paramount+. The new site leads with the actors' own work, lets people book every service online, and took the mobile speed score from 43 to 98.",
     categories: ["Website Design", "Web Development", "Conversion"],
     client: "Shiki Studios",
     timeline: "2026",
@@ -95,155 +95,134 @@ export const caseStudies: CaseStudy[] = [
     clientBlurb:
       "A premium on-camera acting school in Toronto, founded by working actor Kayleigh Shikanai. Alumni have gone on to appear on Netflix, Prime Video, and Paramount+.",
     challengeSummary:
-      "The website didn't match the calibre of the school. It undersold Shiki's track record, created friction between interest and booking, and gave Kayleigh no visibility into what her ad spend was doing.",
+      "The website didn't match the calibre of the school. It undersold Shiki's track record, created friction between interest and booking, and gave Kayleigh no visibility into what their ad spend was doing.",
     solution:
-      "A demo-reel-led rebuild with social proof up front, Cal.com and Stripe booking on every service, and full analytics, engineered for a perfect 100 PageSpeed score.",
+      "A rebuild led by demo reel footage, with social proof up front, Cal.com and Stripe booking, full analytics, and automatic follow-up for unfinished sign-ups.",
     contact: {
       name: "Kayleigh Shikanai",
       role: "Founder, Shiki Studios",
       image: "/founder-kayleigh.webp",
     },
     challenge: [
-      "Kayleigh Shikanai is a working actor and the founder of Shiki Studios, a premium on-camera acting school in Toronto whose alumni have gone on to appear on Netflix, Prime Video, and Paramount+. She had already built something special. My job was to give it a digital home that matched.",
-      "Shiki Studios had a thriving school, a loyal community, and a genuinely impressive track record. The opportunity was to bring the website up to the same level as the work, to create an online presence that reflected the calibre of the school, communicated its results immediately, and made it effortless for an interested actor to take the next step.",
-      "There were a few specific things I wanted the new site to do well. I wanted it to feel premium from the first second, the way the school itself does. I wanted to remove any friction between someone being interested and someone booking, so a prospective student could move forward the moment they were ready rather than waiting on a back-and-forth. And I wanted to give Kayleigh real visibility into her own marketing, a way to actually see what was working so that the money she puts into advertising could be spent with confidence rather than guesswork.",
-      "That last point mattered more than it might sound. Like a lot of business owners, Kayleigh was investing in paid advertising without analytics in place to tell her where her traffic was coming from or what was converting. Giving her that clarity was one of the most valuable things I could do.",
+      "The school was thriving, with a loyal community and an impressive track record. The website didn't show it. My job was to bring it up to the level of the work and make the next step easy for an interested actor.",
     ],
     resultsLine:
-      "100/100 desktop PageSpeed (up from 44) · 6× faster load · 97% less Total Blocking Time · mobile 43 → 83",
+      "+41% sign-ups · mobile speed score 43 → 98 · 7× faster on mobile · 100/100 accessibility and SEO",
     challengeBlocks: [
       {
         kind: "text",
-        text: "Kayleigh Shikanai is a working actor and the founder of Shiki Studios, a premium on-camera acting school in Toronto whose alumni have gone on to appear on Netflix, Prime Video, and Paramount+. She had already built something special. My job was to give it a digital home that matched.",
+        text: "Kayleigh Shikanai is a working actor and the founder of Shiki Studios, a premium on-camera acting school in Toronto whose alumni have gone on to appear on Netflix, Prime Video, and Paramount+.",
       },
       {
         kind: "text",
-        text: "The school was thriving, with a loyal community and a genuinely impressive track record. The opportunity was to bring the website up to the same level as the work, so it reflected the calibre of the school, communicated its results immediately, and made it effortless for an interested actor to take the next step.",
+        text: "The school was thriving, with a loyal community and an impressive track record. The website didn't show it. My job was to bring it up to the level of the work and make the next step easy for an interested actor.",
       },
-      { kind: "heading", label: "Website Goals" },
-      {
-        kind: "text",
-        text: "I wanted the new site to do three things well:",
-      },
+      { kind: "heading", label: "Website goals" },
       {
         kind: "list",
         ordered: true,
         items: [
           "Feel premium from the first second, the way the school itself does.",
-          "Remove the friction between interest and booking, so a prospective student could move forward the moment they were ready instead of waiting on back-and-forth.",
-          "Give Kayleigh real visibility into her marketing, so the money she spends on advertising could be spent with confidence rather than guesswork.",
+          "Remove the friction between interest and booking, so an actor could move forward the moment they were ready.",
+          "Show Kayleigh what their marketing was doing, so they could spend on ads with confidence.",
         ],
       },
       {
         kind: "text",
-        text: "That last point mattered more than it sounds. Like a lot of business owners, Kayleigh was paying for ads without analytics to tell her where her traffic came from or what was converting. Giving her that clarity was one of the most valuable things I could do.",
+        text: "That last point mattered more than it sounds. Kayleigh was paying for ads without analytics to show where visitors came from or which ones booked.",
       },
     ],
     approach: [
-      "If there is one part of a website worth obsessing over, it is the hero, the first screen someone sees before they scroll. Research consistently shows that visitors form an impression of a site within the first few seconds, and a large share decide in that window whether they are going to keep exploring. You do not get a second chance at it. Whatever the hero communicates is, for most visitors, the entire first impression of the business. So the central question I asked was simple: in those first few seconds, what is the single most powerful thing I can show someone?",
-      "For Shiki Studios, the answer was clear. The most persuasive thing about the school is the work it produces and the track record behind it, so I built the hero around exactly that. The new hero leads with a demo reel, the exact thing a student walks away with after taking the class. Rather than telling a visitor what they would get, I show them. Within the first second of landing on the site, a prospective actor is watching the precise outcome they are there for. That is far more convincing than any headline could be, because it is proof of the deliverable rather than a claim about it.",
-      "Alongside that, I placed strong social proof directly in the hero, a deliberate strategic choice that came out of researching how other acting studios present themselves. A consistent pattern stood out. Many studios have genuinely impressive social proof, well-known actors who trained with them and major credits among their alumni, but it tends to live deep inside the site, several scrolls down or on a separate page. It is great material, but most visitors never get far enough to see it.",
-      "I saw that as an opportunity. Shiki Studios has a real, recognizable track record, so I made sure that track record is one of the first things a visitor sees rather than something they have to go looking for. If the strongest thing about the school is its results, those results should be working on the visitor from the very first second. I then reinforced and expanded on the social proof further down the page, so the credibility the hero introduces gets backed up and deepened as someone keeps reading.",
-      "The next focus was making it as easy as possible for someone to actually book once they were interested. For a service business, the window between someone deciding they want something and actually committing can be narrow, and every extra step in that window costs you people. I integrated Cal.com across every bookable service on the site: coaching sessions, self-tape bookings, demo reel shoots, career consultations, and studio rentals. Every service now has live calendar availability built right into the page. An interested actor can see real openings, pick their time, and confirm their booking in under a minute, without sending a single email.",
-      "For the flagship five-week acting class, I integrated Stripe directly into the site with two clear payment paths: a $100 deposit to hold a seat, or full payment upfront for those who prefer. Payment now happens on the spot, at the point of decision, instead of becoming another thing to coordinate over email. The through line across all of it was the same: when someone decides they want to work with Shiki Studios, nothing should stand between that decision and the booking.",
-      "I set up full analytics tracking through Google Analytics so that, for the first time, Kayleigh has complete visibility into her own site. Where her traffic is coming from, which services are getting the most attention, how visitors move through the pages, and where they convert. Every future marketing decision can now be made based on real data rather than guesswork, which means her advertising spend can be directed with far more confidence.",
-      "Performance was treated as seriously as design. The site is built on Next.js with a server-side architecture engineered for speed. Assets are optimised, the hero video is compressed and served at the right resolution for each device, and the build is tuned specifically for fast loading on mobile, where most of the school's traffic lands.",
-      "The improvement is dramatic and measurable. On desktop, the site now scores a perfect 100 on Google's PageSpeed performance benchmark, up from 44. The largest piece of content on the page loads in 0.6 seconds rather than 3.8, making it more than 6 times faster, an 84% reduction in load time. The overall Speed Index improved by 71%, and Total Blocking Time, the amount of time the page is frozen and unresponsive while it loads, dropped from 720 milliseconds to just 20, a 97% reduction. Best Practices and SEO both score 100 as well.",
-      "The mobile gains were even larger, which matters because most visitors arrive on a phone and phones are where people abandon a slow page fastest. The mobile performance score nearly doubled, from 43 to 83. The main content now loads in 4.4 seconds instead of 15.4, roughly 3.5 times faster. And the Speed Index, which measures how quickly the page visibly fills in, went from 23.7 seconds to 2.2, making the new site close to 11 times faster to load on mobile, a reduction of more than 90%.",
-      "Kayleigh now has a website that works as hard as she does. It reflects the premium school she has built, it shows prospective students the calibre of work they can expect within seconds of arriving, and it lets them book any service the moment they are ready. Behind the scenes, she finally has the data to understand what is working and to spend her marketing budget with real confidence. A school with alumni on Netflix and Paramount+ deserves a website that shows it. Now it has one.",
+      "I rebuilt the site around demo reel footage and the school's track record, added live booking and payment, set up analytics, and built an automatic follow-up for actors who leave before paying.",
     ],
     results: [
-      { metric: "+41%", description: "More actors enrolled after launch, on almost no marketing" },
-      { metric: "100/100", description: "Desktop PageSpeed performance, up from 44" },
-      { metric: "6× faster", description: "Largest content loads in 0.6s, down from 3.8s" },
-      { metric: "43 → 83", description: "Mobile performance score, nearly doubled" },
+      { metric: "+41%", description: "Sign-ups after launch, as reported by the founder" },
+      { metric: "43 → 98", description: "Mobile performance score" },
+      { metric: "7× faster", description: "Main content on mobile loads in 2.0s, down from 15.4s" },
+      { metric: "100/100", description: "Accessibility and SEO scores" },
     ],
     resultBlocks: [
       {
         kind: "text",
-        text: "The improvement was dramatic and measurable, on both desktop and mobile. Faster load times, stronger SEO, and a site that finally showcases the calibre of Kayleigh's work while making it effortless to take the next step.",
+        text: "Sign-ups rose 41% after the new site launched, during a season when Kayleigh expected them to dip.",
       },
       {
-        kind: "list",
-        label: "Desktop",
-        items: [
-          "A perfect 100 on Google's PageSpeed performance benchmark, up from 44.",
-          "84% faster load time, the largest content now appears in 0.6s instead of 3.8s.",
-          "71% improvement in overall Speed Index.",
-          "Total Blocking Time cut 97%, from 720ms to just 20ms.",
-          "A perfect 100 on both Best Practices and SEO.",
-        ],
-      },
-      {
-        kind: "list",
-        label: "Mobile",
-        items: [
-          "Performance score nearly doubled, from 43 to 83.",
-          "Main content now loads in 4.4s instead of 15.4s, about 3.5× faster.",
-          "Speed Index dropped from 23.7s to 2.2s, roughly 11× faster to visibly load.",
-        ],
+        kind: "text",
+        text: "The site is also far faster, especially on phones.",
       },
     ],
+    testimonial: {
+      quote:
+        "I've received a lot of compliments on the website. It gives Shiki Studios a more prestige, high-quality look. Sign-ups are up 41% since the new site launched. It's summer, when I expected them to dip, but we nearly matched my best month of the year. I love it.",
+      author: "Kayleigh Shikanai",
+      role: "Founder, Shiki Studios",
+      image: "/founder-kayleigh.webp",
+    },
     pullQuote:
       "If the strongest thing about the school is its results, those results should be working on the visitor from the very first second.",
-    // Approach narrative with visuals inline. Drop screenshots into /public and
-    // fill the empty `src` / `before` paths; until then they show clean placeholders.
     approachBlocks: [
-      { kind: "heading", label: "Hero Section" },
+      { kind: "heading", label: "Hero section" },
       {
         kind: "text",
-        text: "If one part of a website is worth obsessing over, it's the hero, the first screen before anyone scrolls. Visitors form an impression within seconds and decide in that window whether to keep exploring.",
+        text: "The hero is the first thing anyone sees, and often what decides whether they stay. So I asked one question: what's the most powerful thing I could show someone in those first few seconds?",
       },
       {
         kind: "text",
-        text: "So the question was simple: in those first few seconds, what's the single most powerful thing I could show someone on Shiki Studios' site?",
-      },
-      {
-        kind: "text",
-        text: "The answer was the work itself. The new hero leads with a demo reel, the exact thing a student walks away with after the class. Rather than telling a visitor what they'd get, I show them, the precise outcome they're there for, within the first second.",
+        text: "The answer was the work itself. The hero leads with demo reel footage, the very thing a student walks away with after the class. Visitors see the outcome before they read a word about it.",
       },
       {
         kind: "beforeAfter",
         title: "The hero, before and after",
         before: "/case-shiki-before.png",
-        after: "/case-shiki-after.png",
+        after: "/case-shiki-hero-after.jpg",
       },
       {
         kind: "text",
-        text: "I paired that with social proof placed directly in the hero, a choice that came out of studying how other acting studios present themselves. Many have impressive credentials, well-known actors and major credits, but bury them several scrolls down or on a separate page, where most visitors never see them.",
+        text: "I paired it with social proof. Many acting studios have impressive credits but bury them several scrolls down or on a separate page. Shiki's track record sits right in the hero, and the rest of the page builds on it.",
+      },
+      { kind: "heading", label: "Booking" },
+      {
+        kind: "text",
+        text: "Every extra step between deciding and booking costs you people. I added live Cal.com booking for coaching, self-tapes, demo reel shoots, career consultations, and studio rentals. An actor can see what's open, pick a time, and confirm without sending an email.",
       },
       {
         kind: "text",
-        text: "Shiki has a real, recognizable track record, so I led with it, then reinforced and expanded it further down the page.",
-      },
-      { kind: "heading", label: "Booking Page" },
-      {
-        kind: "text",
-        text: "The next focus was making it as easy as possible to book once someone was interested. For a service business, the window between deciding and committing is narrow, and every extra step costs you people. I integrated Cal.com across every bookable service: coaching, self-tape sessions, demo reel shoots, career consultations, and studio rentals. An interested actor can see live availability, pick a time, and confirm in under a minute, without sending a single email.",
-      },
-      {
-        kind: "text",
-        text: "For the flagship five-week class, I integrated Stripe directly into the site with two clear paths: a $100 deposit to hold a seat, or full payment upfront. Payment now happens at the point of decision instead of becoming another thing to coordinate over email. The through line was the same throughout: when someone decides they want to work with Shiki Studios, nothing should stand between that decision and the booking.",
+        text: "For the flagship five-week class, I built Stripe payment into the sign-up, with two clear choices: a $100 deposit to hold a seat, or full payment upfront.",
       },
       { kind: "heading", label: "Analytics" },
       {
         kind: "text",
-        text: "I set up full Google Analytics tracking so that, for the first time, Kayleigh can see where her traffic comes from, which services get the most attention, how visitors move through the site, and where they convert. Every marketing decision can now be made on real data, which means her ad spend can be directed with far more confidence.",
+        text: "I set up Google Analytics so that, for the first time, Kayleigh can see where visitors come from, which services get the most attention, and where people book. Their marketing decisions can now start from real data.",
       },
       { kind: "heading", label: "Performance" },
       {
         kind: "text",
-        text: "Performance was treated as seriously as design. The site is built on Next.js with a server-side architecture engineered for speed: optimised assets, a compressed hero video served at the right resolution per device, and a build tuned for fast loading on mobile, where most of the school's traffic lands.",
+        text: "I treated speed as seriously as design. The site is built on Next.js, with images and video sized for each device and extra care on mobile, where most of the school's visitors are.",
+      },
+      { kind: "heading", label: "Improving it after launch" },
+      {
+        kind: "text",
+        text: "Launch wasn't the end of the job. Some actors were starting the sign-up form and leaving before they paid, and nothing was bringing them back.",
+      },
+      {
+        kind: "text",
+        text: "So I built a follow-up. If someone leaves before paying, they get one friendly email about an hour later, with a link that takes them back to sign-up with their answers already filled in. It only ever sends once, and it doesn't go to anyone who has already paid or opted out.",
+      },
+      {
+        kind: "text",
+        text: "In the first month, 3% of the actors who got that email went on to enrol and pay. They had already left, and Kayleigh didn't have to chase anyone.",
       },
     ],
     report: {
+      subtitle:
+        "Homepage scores from Google's Lighthouse, the test behind PageSpeed. “After” is the middle of three runs in December 2026. Scores vary slightly between runs.",
       gauges: [
-        { label: "Desktop PageSpeed", before: 44, after: 100 },
-        { label: "Mobile PageSpeed", before: 43, after: 83 },
+        { label: "Mobile performance score", before: 43, after: 98 },
+        { label: "Desktop performance score", before: 44, after: 99 },
       ],
       bars: [
-        { label: "Largest Contentful Paint", before: 3.8, after: 0.6, unit: "s" },
-        { label: "Total Blocking Time", before: 720, after: 20, unit: "ms" },
+        { label: "Mobile main content loads", before: 15.4, after: 2.0, unit: "s" },
+        { label: "Desktop main content loads", before: 3.8, after: 0.9, unit: "s" },
         { label: "Mobile Speed Index", before: 23.7, after: 2.2, unit: "s" },
       ],
     },

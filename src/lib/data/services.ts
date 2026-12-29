@@ -956,7 +956,7 @@ const serviceList: Service[] = [
       "Trust is engineered, not decorated. I design and build the site myself, so the premium positioning survives from first concept to live site.",
     forWho: "Premium service brands, studios, agencies & firms",
     trustSignal:
-      "Designed & built Synthminds (clients incl. NVIDIA, PwC, Kraft Heinz) · Shiki Studios: 100/100 PageSpeed, 6× faster",
+      "Designed & built Synthminds (clients incl. NVIDIA, PwC, Kraft Heinz) · Shiki Studios: sign-ups up 41%, mobile speed score 43 → 98",
     doorPain: "“My website makes us look cheaper than we are.”",
     doorOutcome:
       "Win high-value clients and justify your fees, before a prospect makes contact.",
@@ -1086,9 +1086,9 @@ const serviceList: Service[] = [
     proofIntro:
       "I design and build it myself, no template that looks like everyone else's. One person accountable for the result is how a site carries premium positioning all the way to launch.",
     proofPoints: [
-      { metric: "100/100", label: "Desktop PageSpeed for Shiki Studios, up from 44" },
-      { metric: "6×", label: "Faster load time for Shiki Studios" },
-      { metric: "+41%", label: "More actors enrolled after Shiki Studios' launch" },
+      { metric: "43 → 98", label: "Mobile speed score for Shiki Studios" },
+      { metric: "7×", label: "Faster mobile load for Shiki Studios" },
+      { metric: "+41%", label: "Sign-ups after Shiki Studios' launch" },
     ],
     caseStudySlugs: ["shiki-studios-acting-school"],
     faqs: [
@@ -1123,7 +1123,7 @@ const serviceList: Service[] = [
     ctaSubhead:
       "Book a consultation and we'll look at where your current site is costing you high-value clients, and what it would take to fix it.",
     ctaButton: "Book a consultation",
-    ctaProof: "Designed and built end-to-end · 100 PageSpeed, 6× faster for Shiki Studios · +41% more enrollments after launch",
+    ctaProof: "Designed and built end-to-end · Sign-ups up 41% after launch for Shiki Studios · Mobile speed score 43 → 98",
     whoItsFor:
       "Premium service brands, studios, agencies, and firms whose website makes them look cheaper than they are.",
     typicalEngagement:

@@ -602,7 +602,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "northern-touch-vintage",
     title:
-      "Building a Photoreal 3D Storefront for a Toronto Vintage Shop That Changes With the Weather",
+      "Building a Photoreal 3D Storefront for a Toronto Vintage Shop",
     cardTitle: "A Photoreal 3D Storefront for a Toronto Vintage Shop",
     image: "/case-ntv-hero.jpg",
     cover: "/case-ntv-cover.jpg",

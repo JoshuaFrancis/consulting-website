@@ -956,7 +956,7 @@ const serviceList: Service[] = [
       "Trust is engineered, not decorated. I design and build the site myself, so the premium positioning survives from first concept to live site.",
     forWho: "Premium service brands, studios, agencies & firms",
     trustSignal:
-      "Designed & built Synthminds (clients incl. NVIDIA, PwC, Kraft Heinz) · Shiki Studios: sign-ups up 41%, mobile speed score 43 → 98",
+      "Designed & built Synthminds (clients incl. NVIDIA, PwC, Kraft Heinz) · Shiki Studios: 41% more sign-ups, mobile speed score 43 → 98",
     doorPain: "“My website makes us look cheaper than we are.”",
     doorOutcome:
       "Win high-value clients and justify your fees, before a prospect makes contact.",
@@ -1123,7 +1123,7 @@ const serviceList: Service[] = [
     ctaSubhead:
       "Book a consultation and we'll look at where your current site is costing you high-value clients, and what it would take to fix it.",
     ctaButton: "Book a consultation",
-    ctaProof: "Designed and built end-to-end · Sign-ups up 41% after launch for Shiki Studios · Mobile speed score 43 → 98",
+    ctaProof: "Designed and built end-to-end · 41% more sign-ups after launch for Shiki Studios · Mobile speed score 43 → 98",
     whoItsFor:
       "Premium service brands, studios, agencies, and firms whose website makes them look cheaper than they are.",
     typicalEngagement:

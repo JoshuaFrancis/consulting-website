@@ -10,7 +10,7 @@
 
 ## Work (case studies)
 
-- [Shiki Studios](https://joshuafrancis.ca/work/shiki-studios-acting-school): Rebuilt the website for a Toronto acting school whose alumni appear on Netflix, Prime Video, and Paramount+. Sign-ups up 41% after launch, as reported by the founder; mobile speed score 98 (up from 43).
+- [Shiki Studios](https://joshuafrancis.ca/work/shiki-studios-acting-school): Rebuilt the website for a Toronto acting school whose alumni appear on Netflix, Prime Video, and Paramount+. 41% more sign-ups after launch, as reported by the founder; mobile speed score 98 (up from 43).
 - [All work](https://joshuafrancis.ca/work): Full case study index.
 
 ## Contact

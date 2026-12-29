@@ -83,8 +83,8 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "shiki-studios-acting-school",
     title:
-      "Sign-Ups Up 41%: Rebuilding the Website for a Toronto Acting School with Alumni on Netflix",
-    cardTitle: "Sign-Ups Up 41% for a Toronto Acting School with Alumni on Netflix",
+      "41% More Sign-Ups: Rebuilding the Website for a Toronto Acting School with Alumni on Netflix",
+    cardTitle: "41% More Sign-Ups for a Toronto Acting School with Alumni on Netflix",
     image: "/shiki-studios.jpg",
     cover: "/case-shiki-stage.png",
     url: "https://shikistudios.com",
